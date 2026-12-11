@@ -1,0 +1,10 @@
+{
+  "manifest": {
+    "name": "ITC Plaza Font",
+    "version": "1.0.0",
+    "author": "Bendo."
+  },
+  "fonts": {
+    "*": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf"
+  }
+}
