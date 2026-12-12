@@ -1,0 +1,27 @@
+{
+  "name": "ITC Plaza Font Only",
+  "description": "Applies ITC Plaza font without changing Discord colors",
+  "authors": [
+    {
+      "name": "Bendo",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "fonts": {
+    "ggsans-400": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-400-italic": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-500": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-500-italic": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-600": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-600-italic": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-700": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-700-italic": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-800": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ggsans-800-italic": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "normal": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "semibold": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "bold": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf",
+    "ABCGintoNord-ExtraBold": "https://github.com/BendoXD/ITC-PLaza/raw/refs/heads/main/PlazaITC-Normal.ttf"
+  }
+}
